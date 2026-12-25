@@ -444,15 +444,15 @@
 <div class="container">
     <header>
         <h1>🎵 Meting 音乐解析站</h1>
-        <p>目前只支持网易云</p>
+        <p>目前只支持网易云与酷狗</p>
     </header>
 
     <div class="search-panel">
         <select id="server">
             <option value="netease">网易云音乐</option>
-            <option value="tencent">QQ 音乐</option>
+            <!-- <option value="tencent">QQ 音乐</option> -->
             <option value="kugou">酷狗音乐</option>
-            <option value="baidu">百度音乐</option>
+            <!-- <option value="baidu">百度音乐</option> -->
         </select>
         <select id="type">
             <option value="search">搜索歌曲</option>
@@ -506,7 +506,7 @@
         </div>
     </div>
 
-    <div class="eq-panel">
+    <div class="eq-panel" style="display: none">
         <div class="eq-toggle" onclick="toggleEQ()">
             <span id="eqStatus">🔇</span> 音效均衡器 (EQ)
         </div>
@@ -631,7 +631,7 @@
 
         } catch (error) {
             console.error(error);
-            alert('获取失败: ' + error.message + '\n\n提示: 如果提示 CORS 跨域错误，可能是该 API 未开启跨域允许，建议使用浏览器跨域插件或本地代理测试。');
+            alert('获取失败: ' + error.message + '\n\n提示: 建议再试一次。');
         } finally {
             loader.classList.remove('active');
         }
